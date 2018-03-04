@@ -1,7 +1,7 @@
 Welcome to the Weather_Telegram_bot wiki!
 This Telegram bot has been created with the aim of providing accurate weather forecast information within Spain.
 
-It is intended to provide a similar functionality as [weatherman_bot](https://telegram.me/weatherman_bot), but with improved accuracy thanks to nationalweather forecast sources: [Aemet](http://www.aemet.es/es/portada) and [eltiempo.es](https://www.eltiempo.es/)
+It is intended to provide a similar functionality as [weatherman_bot](https://telegram.me/weatherman_bot), but with improved accuracy thanks to nationalweather forecast sources: [Aemet](http://www.aemet.es/es/portada) and [eltiempo.es](https://www.eltiempo.es/) (Update: eltiempo.es has updated the website, so parsing their data is no longer working. Since that part of the code is messy and not so easy to develop, I've commented it out)
 
 This bot has been created using bot examples and documentation from [python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot).
 
